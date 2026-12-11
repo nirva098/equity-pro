@@ -1,0 +1,1399 @@
+{
+    "run_id": "2026-12-11-premarket-5a271566",
+    "date": "2026-12-11",
+    "market_context": {
+        "regime": "risk_on",
+        "nifty_close": 25719.44921875,
+        "vix": 14.520000457763672,
+        "fii_net": -444.4499999999989,
+        "us_futures_change": 0.6394608968306901,
+        "nifty_5d_return": 0.27662131801079987,
+        "event_flag": "none",
+        "regime_narrative": ""
+    },
+    "candidates": [
+        {
+            "ticker": "MCX.NS",
+            "setup": "quality_compounder",
+            "score": 4.3009,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 39.0%",
+                "D/E 0.002",
+                "4.6% from 52w high"
+            ],
+            "ai_rank": 1,
+            "ai_decision": "trade",
+            "ai_conviction": 6.0,
+            "why_now": "ROCE 39.0%; D/E 0.002",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "full"
+        },
+        {
+            "ticker": "PIDILITIND.NS",
+            "setup": "quality_compounder",
+            "score": 4.2126,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 28.5%",
+                "D/E 0.039",
+                "5.9% from 52w high"
+            ],
+            "ai_rank": 2,
+            "ai_decision": "trade",
+            "ai_conviction": 5.9,
+            "why_now": "ROCE 28.5%; D/E 0.039",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "full"
+        },
+        {
+            "ticker": "MARICO.NS",
+            "setup": "quality_compounder",
+            "score": 4.157,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 38.8%",
+                "D/E 0.132",
+                "1.0% from 52w high"
+            ],
+            "ai_rank": 3,
+            "ai_decision": "trade",
+            "ai_conviction": 5.9,
+            "why_now": "ROCE 38.8%; D/E 0.132",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "full"
+        },
+        {
+            "ticker": "FORCEMOT.NS",
+            "setup": "quality_compounder",
+            "score": 4.3837,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 33.8%",
+                "D/E 0.0",
+                "7.9% from 52w high"
+            ],
+            "ai_rank": 4,
+            "ai_decision": "trade",
+            "ai_conviction": 5.8,
+            "why_now": "ROCE 33.8%; D/E 0.0",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half"
+        },
+        {
+            "ticker": "BSE.NS",
+            "setup": "quality_compounder",
+            "score": 4.3279,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "ROCE 40.9%",
+                "D/E 0.0",
+                "10.4% from 52w high"
+            ],
+            "ai_rank": 5,
+            "ai_decision": "trade",
+            "ai_conviction": 5.7,
+            "why_now": "ROCE 40.9%; D/E 0.0",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half"
+        },
+        {
+            "ticker": "PNB.NS",
+            "setup": "momentum_pullback",
+            "score": 4.2123,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 29.0%",
+                "RSI 42.4",
+                "ADX 37.9"
+            ],
+            "ai_rank": 6,
+            "ai_decision": "trade",
+            "ai_conviction": 5.6,
+            "why_now": "3M return 29.0%; RSI 42.4",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half"
+        },
+        {
+            "ticker": "INDHOTEL.NS",
+            "setup": "momentum_pullback",
+            "score": 4.2085,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 27.3%",
+                "RSI 50.9",
+                "ADX 31.6"
+            ],
+            "ai_rank": 7,
+            "ai_decision": "trade",
+            "ai_conviction": 5.6,
+            "why_now": "3M return 27.3%; RSI 50.9",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half"
+        },
+        {
+            "ticker": "BEL.NS",
+            "setup": "quality_compounder",
+            "score": 4.1868,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "ROCE 31.9%",
+                "D/E 0.003",
+                "11.4% from 52w high"
+            ],
+            "ai_rank": 8,
+            "ai_decision": "trade",
+            "ai_conviction": 5.6,
+            "why_now": "ROCE 31.9%; D/E 0.003",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half"
+        },
+        {
+            "ticker": "KOTAKBANK.NS",
+            "setup": "momentum_pullback",
+            "score": 4.1777,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 21.3%",
+                "RSI 45.5",
+                "ADX 79.2"
+            ],
+            "ai_rank": 9,
+            "ai_decision": "trade",
+            "ai_conviction": 5.5,
+            "why_now": "3M return 21.3%; RSI 45.5",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half"
+        },
+        {
+            "ticker": "PHOENIXLTD.NS",
+            "setup": "momentum_pullback",
+            "score": 4.1712,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 20.0%",
+                "RSI 48.1",
+                "ADX 47.7"
+            ],
+            "ai_rank": 10,
+            "ai_decision": "trade",
+            "ai_conviction": 5.5,
+            "why_now": "3M return 20.0%; RSI 48.1",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half"
+        }
+    ],
+    "screened_candidates": [
+        {
+            "ticker": "FORCEMOT.NS",
+            "setup": "quality_compounder",
+            "score": 4.3837,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 33.8%",
+                "D/E 0.0",
+                "7.9% from 52w high"
+            ]
+        },
+        {
+            "ticker": "BSE.NS",
+            "setup": "quality_compounder",
+            "score": 4.3279,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "ROCE 40.9%",
+                "D/E 0.0",
+                "10.4% from 52w high"
+            ]
+        },
+        {
+            "ticker": "MCX.NS",
+            "setup": "quality_compounder",
+            "score": 4.3009,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 39.0%",
+                "D/E 0.002",
+                "4.6% from 52w high"
+            ]
+        },
+        {
+            "ticker": "PIDILITIND.NS",
+            "setup": "quality_compounder",
+            "score": 4.2126,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 28.5%",
+                "D/E 0.039",
+                "5.9% from 52w high"
+            ]
+        },
+        {
+            "ticker": "PNB.NS",
+            "setup": "momentum_pullback",
+            "score": 4.2123,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 29.0%",
+                "RSI 42.4",
+                "ADX 37.9"
+            ]
+        },
+        {
+            "ticker": "INDHOTEL.NS",
+            "setup": "momentum_pullback",
+            "score": 4.2085,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 27.3%",
+                "RSI 50.9",
+                "ADX 31.6"
+            ]
+        },
+        {
+            "ticker": "BEL.NS",
+            "setup": "quality_compounder",
+            "score": 4.1868,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "ROCE 31.9%",
+                "D/E 0.003",
+                "11.4% from 52w high"
+            ]
+        },
+        {
+            "ticker": "KOTAKBANK.NS",
+            "setup": "momentum_pullback",
+            "score": 4.1777,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 21.3%",
+                "RSI 45.5",
+                "ADX 79.2"
+            ]
+        },
+        {
+            "ticker": "PHOENIXLTD.NS",
+            "setup": "momentum_pullback",
+            "score": 4.1712,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 20.0%",
+                "RSI 48.1",
+                "ADX 47.7"
+            ]
+        },
+        {
+            "ticker": "MARICO.NS",
+            "setup": "quality_compounder",
+            "score": 4.157,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 38.8%",
+                "D/E 0.132",
+                "1.0% from 52w high"
+            ]
+        },
+        {
+            "ticker": "HDFCAMC.NS",
+            "setup": "quality_compounder",
+            "score": 4.1229,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "ROCE 38.5%",
+                "D/E nan",
+                "10.7% from 52w high"
+            ]
+        },
+        {
+            "ticker": "TATACONSUM.NS",
+            "setup": "momentum_pullback",
+            "score": 4.0637,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 15.2%",
+                "RSI 47.4",
+                "ADX 36.6"
+            ]
+        },
+        {
+            "ticker": "HCLTECH.NS",
+            "setup": "quality_compounder",
+            "score": 4.0506,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "ROCE 27.2%",
+                "D/E 0.069",
+                "11.9% from 52w high"
+            ]
+        },
+        {
+            "ticker": "BOSCHLTD.NS",
+            "setup": "quality_compounder",
+            "score": 4.0465,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 24.2%",
+                "D/E 0.008",
+                "1.4% from 52w high"
+            ]
+        },
+        {
+            "ticker": "KALYANKJIL.NS",
+            "setup": "quality_compounder",
+            "score": 4.0182,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 26.7%",
+                "D/E 0.97",
+                "6.8% from 52w high"
+            ]
+        },
+        {
+            "ticker": "COFORGE.NS",
+            "setup": "quality_compounder",
+            "score": 4.0133,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 18.6%",
+                "D/E 0.076",
+                "2.0% from 52w high"
+            ]
+        },
+        {
+            "ticker": "PERSISTENT.NS",
+            "setup": "quality_compounder",
+            "score": 4.0133,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 29.4%",
+                "D/E 0.061",
+                "6.0% from 52w high"
+            ]
+        },
+        {
+            "ticker": "ULTRACEMCO.NS",
+            "setup": "momentum_pullback",
+            "score": 4.0073,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "3M return 11.2%",
+                "RSI 43.7",
+                "ADX 34.6"
+            ]
+        },
+        {
+            "ticker": "LAURUSLABS.NS",
+            "setup": "quality_compounder",
+            "score": 4.0067,
+            "expected_R": 2.5,
+            "hard_pass": true,
+            "quant_reasons": [
+                "ROCE 19.5%",
+                "D/E 0.475",
+                "0.9% from 52w high"
+            ]
+        },
+        {
+            "ticker": "HEROMOTOCO.NS",
+            "setup": "quality_compounder",
+            "score": 4.0007,
+            "expected_R": 2.5,
+            "hard_pass": false,
+            "quant_reasons": [
+                "ROCE 31.9%",
+                "D/E 0.036",
+                "13.7% from 52w high"
+            ]
+        }
+    ],
+    "research_briefs": {
+        "FORCEMOT.NS": {
+            "ticker": "FORCEMOT.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 33.8%; D/E 0.0; 7.9% from 52w high",
+            "quant_evidence": [
+                "ROCE 33.8%",
+                "D/E 0.0",
+                "7.9% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "BSE.NS": {
+            "ticker": "BSE.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 40.9%; D/E 0.0; 10.4% from 52w high",
+            "quant_evidence": [
+                "ROCE 40.9%",
+                "D/E 0.0",
+                "10.4% from 52w high"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "MCX.NS": {
+            "ticker": "MCX.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 39.0%; D/E 0.002; 4.6% from 52w high",
+            "quant_evidence": [
+                "ROCE 39.0%",
+                "D/E 0.002",
+                "4.6% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "PIDILITIND.NS": {
+            "ticker": "PIDILITIND.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 28.5%; D/E 0.039; 5.9% from 52w high",
+            "quant_evidence": [
+                "ROCE 28.5%",
+                "D/E 0.039",
+                "5.9% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "PNB.NS": {
+            "ticker": "PNB.NS",
+            "setup": "momentum_pullback",
+            "bull_case": "3M return 29.0%; RSI 42.4; ADX 37.9",
+            "quant_evidence": [
+                "3M return 29.0%",
+                "RSI 42.4",
+                "ADX 37.9"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "INDHOTEL.NS": {
+            "ticker": "INDHOTEL.NS",
+            "setup": "momentum_pullback",
+            "bull_case": "3M return 27.3%; RSI 50.9; ADX 31.6",
+            "quant_evidence": [
+                "3M return 27.3%",
+                "RSI 50.9",
+                "ADX 31.6"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "BEL.NS": {
+            "ticker": "BEL.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 31.9%; D/E 0.003; 11.4% from 52w high",
+            "quant_evidence": [
+                "ROCE 31.9%",
+                "D/E 0.003",
+                "11.4% from 52w high"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "KOTAKBANK.NS": {
+            "ticker": "KOTAKBANK.NS",
+            "setup": "momentum_pullback",
+            "bull_case": "3M return 21.3%; RSI 45.5; ADX 79.2",
+            "quant_evidence": [
+                "3M return 21.3%",
+                "RSI 45.5",
+                "ADX 79.2"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "PHOENIXLTD.NS": {
+            "ticker": "PHOENIXLTD.NS",
+            "setup": "momentum_pullback",
+            "bull_case": "3M return 20.0%; RSI 48.1; ADX 47.7",
+            "quant_evidence": [
+                "3M return 20.0%",
+                "RSI 48.1",
+                "ADX 47.7"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "MARICO.NS": {
+            "ticker": "MARICO.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 38.8%; D/E 0.132; 1.0% from 52w high",
+            "quant_evidence": [
+                "ROCE 38.8%",
+                "D/E 0.132",
+                "1.0% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "HDFCAMC.NS": {
+            "ticker": "HDFCAMC.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 38.5%; D/E nan; 10.7% from 52w high",
+            "quant_evidence": [
+                "ROCE 38.5%",
+                "D/E nan",
+                "10.7% from 52w high"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "TATACONSUM.NS": {
+            "ticker": "TATACONSUM.NS",
+            "setup": "momentum_pullback",
+            "bull_case": "3M return 15.2%; RSI 47.4; ADX 36.6",
+            "quant_evidence": [
+                "3M return 15.2%",
+                "RSI 47.4",
+                "ADX 36.6"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "HCLTECH.NS": {
+            "ticker": "HCLTECH.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 27.2%; D/E 0.069; 11.9% from 52w high",
+            "quant_evidence": [
+                "ROCE 27.2%",
+                "D/E 0.069",
+                "11.9% from 52w high"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "BOSCHLTD.NS": {
+            "ticker": "BOSCHLTD.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 24.2%; D/E 0.008; 1.4% from 52w high",
+            "quant_evidence": [
+                "ROCE 24.2%",
+                "D/E 0.008",
+                "1.4% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "KALYANKJIL.NS": {
+            "ticker": "KALYANKJIL.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 26.7%; D/E 0.97; 6.8% from 52w high",
+            "quant_evidence": [
+                "ROCE 26.7%",
+                "D/E 0.97",
+                "6.8% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "COFORGE.NS": {
+            "ticker": "COFORGE.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 18.6%; D/E 0.076; 2.0% from 52w high",
+            "quant_evidence": [
+                "ROCE 18.6%",
+                "D/E 0.076",
+                "2.0% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "PERSISTENT.NS": {
+            "ticker": "PERSISTENT.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 29.4%; D/E 0.061; 6.0% from 52w high",
+            "quant_evidence": [
+                "ROCE 29.4%",
+                "D/E 0.061",
+                "6.0% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "ULTRACEMCO.NS": {
+            "ticker": "ULTRACEMCO.NS",
+            "setup": "momentum_pullback",
+            "bull_case": "3M return 11.2%; RSI 43.7; ADX 34.6",
+            "quant_evidence": [
+                "3M return 11.2%",
+                "RSI 43.7",
+                "ADX 34.6"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "LAURUSLABS.NS": {
+            "ticker": "LAURUSLABS.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 19.5%; D/E 0.475; 0.9% from 52w high",
+            "quant_evidence": [
+                "ROCE 19.5%",
+                "D/E 0.475",
+                "0.9% from 52w high"
+            ],
+            "setup_fit_score": 7,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        },
+        "HEROMOTOCO.NS": {
+            "ticker": "HEROMOTOCO.NS",
+            "setup": "quality_compounder",
+            "bull_case": "ROCE 31.9%; D/E 0.036; 13.7% from 52w high",
+            "quant_evidence": [
+                "ROCE 31.9%",
+                "D/E 0.036",
+                "13.7% from 52w high"
+            ],
+            "setup_fit_score": 6,
+            "missing_data": [],
+            "must_verify": [
+                "fresh catalyst",
+                "liquidity and gap risk"
+            ]
+        }
+    },
+    "catalyst_checks": {
+        "FORCEMOT.NS": {
+            "ticker": "FORCEMOT.NS",
+            "catalyst_type": "technical",
+            "catalyst": "ROCE 33.8%; D/E 0.0",
+            "catalyst_strength": 6,
+            "freshness": "technical",
+            "evidence": [
+                "ROCE 33.8%",
+                "D/E 0.0",
+                "7.9% from 52w high"
+            ],
+            "source_urls": [
+                "https://www.facebook.com/61590426244891/videos/-force-motors-ltd-a-strong-growth-story-in-the-automobile-sector-force-motors-de/2135953230397774",
+                "https://stockanalysis.com/quote/nse/FORCEMOT",
+                "https://www.gurufocus.com/stock/NSE:FORCEMOT/summary"
+            ]
+        },
+        "BSE.NS": {
+            "ticker": "BSE.NS",
+            "catalyst_type": "technical",
+            "catalyst": "ROCE 40.9%; D/E 0.0",
+            "catalyst_strength": 5,
+            "freshness": "technical",
+            "evidence": [
+                "ROCE 40.9%",
+                "D/E 0.0",
+                "10.4% from 52w high"
+            ],
+            "source_urls": [
+                "https://www.livemint.com/market/stock-market-news/bse-share-price-slips-8-from-record-high-analysts-cite-valuation-risks-buy-sell-or-hold-11749709483322.html",
+                "https://covid.fabriciano.mg.gov.br/official-origin/bse-and-nse-latest-share-news-and-live-price-updates-1764797259",
+                "https://m.economictimes.com/bse-ltd./stocksupdate/companyid-2809.cms"
+            ]
+        },
+        "MCX.NS": {
+            "ticker": "MCX.NS",
+            "catalyst_type": "technical",
+            "catalyst": "ROCE 39.0%; D/E 0.002",
+            "catalyst_strength": 6,
+            "freshness": "technical",
+            "evidence": [
+                "ROCE 39.0%",
+                "D/E 0.002",
+                "4.6% from 52w high"
+            ],
+            "source_urls": [
+                "https://www.investing.com/equities/multi-commodity-exchange-of-india-f-futures-news",
+                "https://www.investing.com/equities/multi-commodity-exchange-of-india",
+                "https://upstox.com/stocks/multi-commodity-exchange-share-price"
+            ]
+        },
+        "PIDILITIND.NS": {
+            "ticker": "PIDILITIND.NS",
+            "catalyst_type": "technical",
+            "catalyst": "ROCE 28.5%; D/E 0.039",
+            "catalyst_strength": 6,
+            "freshness": "technical",
+            "evidence": [
+                "ROCE 28.5%",
+                "D/E 0.039",
+                "5.9% from 52w high"
+            ],
+            "source_urls": [
+                "https://univest.in/blogs/pidilite-industries-latest-news-52-week-high",
+                "https://marketasset.in/stocks/pidilitind",
+                "https://univest.in/blogs/pidilite-industries-ltd-latest-news-52-week-high-june-2026"
+            ]
+        },
+        "PNB.NS": {
+            "ticker": "PNB.NS",
+            "catalyst_type": "technical",
+            "catalyst": "3M return 29.0%; RSI 42.4",
+            "catalyst_strength": 5,
+            "freshness": "technical",
+            "evidence": [
+                "3M return 29.0%",
+                "RSI 42.4",
+                "ADX 37.9"
+            ],
+            "source_urls": [
+                "https://www.indiaipo.in/news/detail/pnb-shares-jump-8-after-q2-results-beat-estimates-jefferies-motilal-oswal-others-raise-target-prices",
+                "https://univest.in/blogs/pnb-share-price-gains-q1-results-20-july-2026",
+                "https://www.moneycontrol.com/news/business/markets/pnb-stock-gains-on-strong-q4-results-but-brokerages-give-sell-call-amid-expensive-valuations-12718950.html"
+            ]
+        },
+        "INDHOTEL.NS": {
+            "ticker": "INDHOTEL.NS",
+            "catalyst_type": "technical",
+            "catalyst": "3M return 27.3%; RSI 50.9",
+            "catalyst_strength": 5,
+            "freshness": "technical",
+            "evidence": [
+                "3M return 27.3%",
+                "RSI 50.9",
+                "ADX 31.6"
+            ],
+            "source_urls": [
+                "https://ca.investing.com/equities/the-indian-hotels",
+                "https://stockanalysis.com/quote/nse/INDHOTEL",
+                "https://www.investing.com/equities/the-indian-hotels"
+            ]
+        },
+        "BEL.NS": {
+            "ticker": "BEL.NS",
+            "catalyst_type": "technical",
+            "catalyst": "ROCE 31.9%; D/E 0.003",
+            "catalyst_strength": 5,
+            "freshness": "technical",
+            "evidence": [
+                "ROCE 31.9%",
+                "D/E 0.003",
+                "11.4% from 52w high"
+            ],
+            "source_urls": [
+                "https://www.niftytrader.in/markets/bel-wins-rs-648-cr-orders-share-price-fall",
+                "https://strota.in/newsroom/2026-06-22/bel",
+                "https://www.venturasecurities.com/news/stocks/577-crores-order-win-lifts-bel-shares-by-06-at-the-open"
+            ]
+        },
+        "KOTAKBANK.NS": {
+            "ticker": "KOTAKBANK.NS",
+            "catalyst_type": "technical",
+            "catalyst": "3M return 21.3%; RSI 45.5",
+            "catalyst_strength": 5,
+            "freshness": "technical",
+            "evidence": [
+                "3M return 21.3%",
+                "RSI 45.5",
+                "ADX 79.2"
+            ],
+            "source_urls": [
+                "https://tradegridnews.com/stock/KOTAKBANK",
+                "https://www.livemint.com/market/market-stats/kotak-mahindra-bank-q4-results-s0003043",
+                "https://www.kalkine.co.in/article/earnings/kotak-mahindra-bank-q1-results-in-focus-as-profit-growth-and-nii-performance-draw-investor-attention"
+            ]
+        },
+        "PHOENIXLTD.NS": {
+            "ticker": "PHOENIXLTD.NS",
+            "catalyst_type": "technical",
+            "catalyst": "3M return 20.0%; RSI 48.1",
+            "catalyst_strength": 5,
+            "freshness": "technical",
+            "evidence": [
+                "3M return 20.0%",
+                "RSI 48.1",
+                "ADX 47.7"
+            ],
+            "source_urls": [
+                "https://trendlyne.com/research-reports/post/PHOENIXLTD/1036/phoenix-mills-ltd?page=4&qstime=1662958841",
+                "https://www.stockopedia.com/share-prices/the-phoenix-mills-NSI:PHOENIXLTD/news?page=2",
+                "https://www.equitypandit.com/share-price/phoenixltd"
+            ]
+        },
+        "MARICO.NS": {
+            "ticker": "MARICO.NS",
+            "catalyst_type": "technical",
+            "catalyst": "ROCE 38.8%; D/E 0.132",
+            "catalyst_strength": 6,
+            "freshness": "technical",
+            "evidence": [
+                "ROCE 38.8%",
+                "D/E 0.132",
+                "1.0% from 52w high"
+            ],
+            "source_urls": [
+                "http://stockanalysis.com/quote/nse/MARICO",
+                "https://www.tradetantra.in/2026/11/marico-shares-rally-6-after-strong-q2.html",
+                "https://simplywall.st/stocks/in/food-beverage-tobacco/nse-marico/marico-shares"
+            ]
+        },
+        "HDFCAMC.NS": {
+            "ticker": "HDFCAMC.NS",
+            "catalyst_type": "technical",
+            "catalyst": "ROCE 38.5%; D/E nan",
+            "catalyst_strength": 5,
+            "freshness": "technical",
+            "evidence": [
+                "ROCE 38.5%",
+                "D/E nan",
+                "10.7% from 52w high"
+            ],
+            "source_urls": [
+                "https://simplywall.st/stocks/in/diversified-financials/nse-hdfcamc/hdfc-asset-management-shares",
+                "https://stocktwits.com/symbol/HDFCAMC.NSE/about",
+                "https://simplywall.st/stocks/in/diversified-financials/nse-hdfcamc/hdfc-asset-management-shares/news/hdfc-asset-management-company-limited-nsehdfcamc-beat-earnin"
+            ]
+        },
+        "TATACONSUM.NS": {
+            "ticker": "TATACONSUM.NS",
+            "catalyst_type": "technical",
+            "catalyst": "3M return 15.2%; RSI 47.4",
+            "catalyst_strength": 5,
+            "freshness": "technical",
+            "evidence": [
+                "3M return 15.2%",
+                "RSI 47.4",
+                "ADX 36.6"
+            ],
+            "source_urls": [
+                "https://alphastreet.com/india/tata-consumer-products-stock-responds-to-recent-earnings-and-sector-conditions/amp",
+                "https://simplywall.st/stocks/in/food-beverage-tobacco/nse-tataconsum/tata-consumer-products-shares?bpId=4350276&amp%3Blink_type=intro",
+                "https://www.kalkine.co.in/article/financial/why-are-tata-consumer-products-nse-tataconsum-shares-in-focus-q1-profit-jumps-nearly-29"
+            ]
+        }
+    },
+    "skeptic_reviews": {
+        "FORCEMOT.NS": {
+            "ticker": "FORCEMOT.NS",
+            "bear_case": "RSI is overheated; weak latest volume",
+            "red_flags": [
+                "RSI is overheated",
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.3,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "BSE.NS": {
+            "ticker": "BSE.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "MCX.NS": {
+            "ticker": "MCX.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "PIDILITIND.NS": {
+            "ticker": "PIDILITIND.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "PNB.NS": {
+            "ticker": "PNB.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "INDHOTEL.NS": {
+            "ticker": "INDHOTEL.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "BEL.NS": {
+            "ticker": "BEL.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "KOTAKBANK.NS": {
+            "ticker": "KOTAKBANK.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "PHOENIXLTD.NS": {
+            "ticker": "PHOENIXLTD.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "MARICO.NS": {
+            "ticker": "MARICO.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "HDFCAMC.NS": {
+            "ticker": "HDFCAMC.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        },
+        "TATACONSUM.NS": {
+            "ticker": "TATACONSUM.NS",
+            "bear_case": "weak latest volume",
+            "red_flags": [
+                "weak latest volume"
+            ],
+            "kill_trade": false,
+            "risk_penalty": 0.15,
+            "invalidation": "Reject if price closes below stop or setup-specific momentum fails."
+        }
+    },
+    "final_rankings": [
+        {
+            "ticker": "MCX.NS",
+            "setup": "quality_compounder",
+            "decision": "trade",
+            "conviction": 6.0,
+            "why_now": "ROCE 39.0%; D/E 0.002",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "full",
+            "rank": 1
+        },
+        {
+            "ticker": "PIDILITIND.NS",
+            "setup": "quality_compounder",
+            "decision": "trade",
+            "conviction": 5.9,
+            "why_now": "ROCE 28.5%; D/E 0.039",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "full",
+            "rank": 2
+        },
+        {
+            "ticker": "MARICO.NS",
+            "setup": "quality_compounder",
+            "decision": "trade",
+            "conviction": 5.9,
+            "why_now": "ROCE 38.8%; D/E 0.132",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "full",
+            "rank": 3
+        },
+        {
+            "ticker": "FORCEMOT.NS",
+            "setup": "quality_compounder",
+            "decision": "trade",
+            "conviction": 5.8,
+            "why_now": "ROCE 33.8%; D/E 0.0",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 4
+        },
+        {
+            "ticker": "BSE.NS",
+            "setup": "quality_compounder",
+            "decision": "trade",
+            "conviction": 5.7,
+            "why_now": "ROCE 40.9%; D/E 0.0",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 5
+        },
+        {
+            "ticker": "PNB.NS",
+            "setup": "momentum_pullback",
+            "decision": "trade",
+            "conviction": 5.6,
+            "why_now": "3M return 29.0%; RSI 42.4",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 6
+        },
+        {
+            "ticker": "INDHOTEL.NS",
+            "setup": "momentum_pullback",
+            "decision": "trade",
+            "conviction": 5.6,
+            "why_now": "3M return 27.3%; RSI 50.9",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 7
+        },
+        {
+            "ticker": "BEL.NS",
+            "setup": "quality_compounder",
+            "decision": "trade",
+            "conviction": 5.6,
+            "why_now": "ROCE 31.9%; D/E 0.003",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 8
+        },
+        {
+            "ticker": "KOTAKBANK.NS",
+            "setup": "momentum_pullback",
+            "decision": "trade",
+            "conviction": 5.5,
+            "why_now": "3M return 21.3%; RSI 45.5",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 9
+        },
+        {
+            "ticker": "PHOENIXLTD.NS",
+            "setup": "momentum_pullback",
+            "decision": "trade",
+            "conviction": 5.5,
+            "why_now": "3M return 20.0%; RSI 48.1",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 10
+        },
+        {
+            "ticker": "HDFCAMC.NS",
+            "setup": "quality_compounder",
+            "decision": "trade",
+            "conviction": 5.5,
+            "why_now": "ROCE 38.5%; D/E nan",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 11
+        },
+        {
+            "ticker": "TATACONSUM.NS",
+            "setup": "momentum_pullback",
+            "decision": "trade",
+            "conviction": 5.4,
+            "why_now": "3M return 15.2%; RSI 47.4",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "rank": 12
+        }
+    ],
+    "trades": [
+        {
+            "ticker": "FORCEMOT.NS",
+            "setup": "quality_compounder",
+            "entry": 24281.94,
+            "sl": 23906.67,
+            "target": 26511.22,
+            "target_source": "atr",
+            "qty": 2,
+            "risk_per_share": 375.27,
+            "total_risk": 750.54,
+            "expected_R": 5.94,
+            "kelly_f": 0.1,
+            "score": 4.3837,
+            "news_sentiment": "neutral",
+            "quant_reasons": [
+                "ROCE 33.8%",
+                "D/E 0.0",
+                "7.9% from 52w high"
+            ],
+            "hard_pass": true,
+            "ai_rank": 4,
+            "ai_conviction": 5.8,
+            "why_now": "ROCE 33.8%; D/E 0.0",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "confidence": 5.8,
+            "catalyst": "ROCE 33.8%; D/E 0.0",
+            "catalyst_type": "technical",
+            "bear_case": "RSI is overheated; weak latest volume"
+        },
+        {
+            "ticker": "MCX.NS",
+            "setup": "quality_compounder",
+            "entry": 3974.14,
+            "sl": 3760.61,
+            "target": 4570.26,
+            "target_source": "atr",
+            "qty": 12,
+            "risk_per_share": 213.53,
+            "total_risk": 2562.36,
+            "expected_R": 2.79,
+            "kelly_f": 0.2,
+            "score": 4.3009,
+            "news_sentiment": "neutral",
+            "quant_reasons": [
+                "ROCE 39.0%",
+                "D/E 0.002",
+                "4.6% from 52w high"
+            ],
+            "hard_pass": true,
+            "ai_rank": 1,
+            "ai_conviction": 6.0,
+            "why_now": "ROCE 39.0%; D/E 0.002",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "full",
+            "confidence": 6.0,
+            "catalyst": "ROCE 39.0%; D/E 0.002",
+            "catalyst_type": "technical",
+            "bear_case": "weak latest volume"
+        },
+        {
+            "ticker": "PNB.NS",
+            "setup": "momentum_pullback",
+            "entry": 150.0,
+            "sl": 144.73,
+            "target": 160.7,
+            "target_source": "atr",
+            "qty": 333,
+            "risk_per_share": 5.27,
+            "total_risk": 1754.91,
+            "expected_R": 2.03,
+            "kelly_f": 0.1,
+            "score": 4.2123,
+            "news_sentiment": "neutral",
+            "quant_reasons": [
+                "3M return 29.0%",
+                "RSI 42.4",
+                "ADX 37.9"
+            ],
+            "hard_pass": false,
+            "ai_rank": 6,
+            "ai_conviction": 5.6,
+            "why_now": "3M return 29.0%; RSI 42.4",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "confidence": 5.6,
+            "catalyst": "3M return 29.0%; RSI 42.4",
+            "catalyst_type": "technical",
+            "bear_case": "weak latest volume"
+        },
+        {
+            "ticker": "INDHOTEL.NS",
+            "setup": "momentum_pullback",
+            "entry": 904.08,
+            "sl": 895.6,
+            "target": 956.06,
+            "target_source": "atr",
+            "qty": 55,
+            "risk_per_share": 8.48,
+            "total_risk": 466.4,
+            "expected_R": 6.13,
+            "kelly_f": 0.1,
+            "score": 4.2085,
+            "news_sentiment": "neutral",
+            "quant_reasons": [
+                "3M return 27.3%",
+                "RSI 50.9",
+                "ADX 31.6"
+            ],
+            "hard_pass": false,
+            "ai_rank": 7,
+            "ai_conviction": 5.6,
+            "why_now": "3M return 27.3%; RSI 50.9",
+            "why_this_over_others": "Ranked by quant score, catalyst strength, and skeptic penalty.",
+            "position_bias": "half",
+            "confidence": 5.6,
+            "catalyst": "3M return 27.3%; RSI 50.9",
+            "catalyst_type": "technical",
+            "bear_case": "weak latest volume"
+        }
+    ],
+    "thesis": {
+        "FORCEMOT.NS": {
+            "thesis": "Catalyst: ROCE 33.8%; D/E 0.0. Risk: RSI is overheated; weak latest volume",
+            "catalyst": "ROCE 33.8%; D/E 0.0",
+            "catalyst_type": "technical",
+            "bear_case": "RSI is overheated; weak latest volume",
+            "confidence": 5.8
+        },
+        "MCX.NS": {
+            "thesis": "Catalyst: ROCE 39.0%; D/E 0.002. Risk: weak latest volume",
+            "catalyst": "ROCE 39.0%; D/E 0.002",
+            "catalyst_type": "technical",
+            "bear_case": "weak latest volume",
+            "confidence": 6.0
+        },
+        "PNB.NS": {
+            "thesis": "Catalyst: 3M return 29.0%; RSI 42.4. Risk: weak latest volume",
+            "catalyst": "3M return 29.0%; RSI 42.4",
+            "catalyst_type": "technical",
+            "bear_case": "weak latest volume",
+            "confidence": 5.6
+        },
+        "INDHOTEL.NS": {
+            "thesis": "Catalyst: 3M return 27.3%; RSI 50.9. Risk: weak latest volume",
+            "catalyst": "3M return 27.3%; RSI 50.9",
+            "catalyst_type": "technical",
+            "bear_case": "weak latest volume",
+            "confidence": 5.6
+        }
+    },
+    "execution_log": [
+        {
+            "ticker": "FORCEMOT.NS",
+            "status": "filled",
+            "entry": 24281.94,
+            "qty": 2,
+            "time": "09:15:00"
+        },
+        {
+            "ticker": "MCX.NS",
+            "status": "filled",
+            "entry": 3974.14,
+            "qty": 12,
+            "time": "09:15:00"
+        },
+        {
+            "ticker": "PNB.NS",
+            "status": "filled",
+            "entry": 150.0,
+            "qty": 333,
+            "time": "09:15:00"
+        },
+        {
+            "ticker": "INDHOTEL.NS",
+            "status": "filled",
+            "entry": 904.08,
+            "qty": 55,
+            "time": "09:15:00"
+        }
+    ],
+    "active_setups": [
+        "value_breakout",
+        "momentum_pullback",
+        "quality_compounder"
+    ],
+    "risk_modifier": 1.0
+}
